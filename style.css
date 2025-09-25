@@ -1,0 +1,25 @@
+body {
+    background-color: lightblue;
+}
+
+h1 {
+    color: darkblue;
+    font-size: 40px;
+    margin: 20px;
+}
+
+p {
+    color: black;
+    font-size: 18px;
+    margin: 15px;
+}
+
+img {
+    margin: 10px;
+}
+
+a {
+    margin: 10px;
+    color: darkred;
+    font-size: 20px;
+}
